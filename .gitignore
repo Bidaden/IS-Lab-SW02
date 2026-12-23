@@ -1,0 +1,8 @@
+ctf_ret
+ctf_inj
+file_del
+file_del_sc
+*.o
+*.bin
+flag1.txt
+dummyfile
